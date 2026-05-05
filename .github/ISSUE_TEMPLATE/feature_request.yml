@@ -1,0 +1,96 @@
+name: Feature Request
+description: Suggest an enhancement or new capability for HakaiYing
+title: "[FEATURE] "
+labels: ["enhancement"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for proposing a feature. Clearly describing the problem and a well-scoped solution helps maintain direction and quality.
+
+  - type: input
+    id: summary
+    attributes:
+      label: Short Summary
+      description: One-line description of the feature
+      placeholder: "e.g. Add structured output for scan results"
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / Limitation
+      description: What problem does this solve?
+      placeholder: "Describe the current limitation or gap"
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: Describe the feature at a high level (no need for deep technical detail)
+      placeholder: "Explain how this feature should work"
+    validations:
+      required: true
+
+  - type: textarea
+    id: workflow
+    attributes:
+      label: Workflow Impact
+      description: How does this fit into or improve the workflow?
+      placeholder: "Where does this integrate (recon, scanning, analysis, reporting)?"
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: Any alternative approaches or trade-offs
+      placeholder: "Other ideas and why this approach is preferred"
+
+  - type: textarea
+    id: benefits
+    attributes:
+      label: Benefits / Impact
+      description: Who benefits and how?
+      placeholder: "Explain the value and expected improvement"
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      description: Importance relative to project direction
+      options:
+        - High — core workflow improvement
+        - Medium — useful enhancement
+        - Low — optional / nice to have
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      description: Area this feature belongs to
+      options:
+        - Reconnaissance
+        - Scanning
+        - Analysis
+        - Reporting
+        - Workflow / Orchestration
+        - Interface / UX
+        - Other
+
+  - type: input
+    id: related
+    attributes:
+      label: Related Issues / PRs
+      description: Link related issues or discussions
+      placeholder: "e.g. #12"
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional Context
+      description: Mockups, references, or extra notes
+      placeholder: "Optional supporting details"

@@ -17,6 +17,12 @@
     <a href="https://github.com/ToolsHive/HakaiYing"><img src="https://img.shields.io/github/languages/top/ToolsHive/HakaiYing?style=for-the-badge&color=9D4EDD" alt="Top Language"></a>
 </p>
 
+<p align="center">
+    <a href="https://github.com/ToolsHive/HakaiYing/discussions"><img src="https://img.shields.io/badge/Discussion-Join%20the%20Talk-7C4DFF?style=for-the-badge&logo=github&logoColor=white" alt="Discussion"></a>&nbsp;
+    <a href="https://github.com/ToolsHive/HakaiYing/issues/new?template=bug_report.yml"><img src="https://img.shields.io/badge/Report Bug-FF61DC?style=for-the-badge&logo=bug&logoColor=white&color=FF6B6B" alt="Report Bug"></a>&nbsp;
+    <a href="https://github.com/ToolsHive/HakaiYing/issues/new?template=feature_request.yml"><img src="https://img.shields.io/badge/Request Feature-FF61DC?style=for-the-badge&logo=bug&logoColor=white&color=4D96FF" alt="Request Feature"></a>
+</p>
+
 </div>
 
 ---

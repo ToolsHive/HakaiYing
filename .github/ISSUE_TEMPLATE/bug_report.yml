@@ -1,0 +1,99 @@
+name: Bug Report
+description: Report a reproducible issue in HakaiYing workflows or behavior
+title: "[BUG] "
+labels: ["bug"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting an issue. Please provide as much detail as possible to help reproduce and resolve it efficiently.
+
+  - type: input
+    id: summary
+    attributes:
+      label: Short Summary
+      description: A clear, one-line description of the issue
+      placeholder: "e.g. Scan workflow fails to complete after reconnaissance stage"
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: Provide a clear sequence of steps to reproduce the issue
+      placeholder: |
+        1. Define target scope
+        2. Start workflow
+        3. Execute scanning phase
+        4. Observe failure
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+      description: What should have happened?
+      placeholder: "Describe the expected outcome"
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual Behavior
+      description: What actually happened? Include errors if available
+      placeholder: "Describe the issue or paste relevant output"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      description: Impact on workflow or system behavior
+      options:
+        - High — blocks core functionality
+        - Medium — affects workflow
+        - Low — minor issue or cosmetic
+
+  - type: input
+    id: scope
+    attributes:
+      label: Affected Scope
+      description: What part of the system is impacted?
+      placeholder: "e.g. reconnaissance, scanning, analysis"
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Provide relevant environment details
+      placeholder: "OS, setup, execution context, etc."
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / Output
+      description: Paste relevant logs, traces, or execution output (truncate if needed)
+
+  - type: markdown
+    attributes:
+      value: |
+        **Note:** If applicable, attach screenshots or minimal reproducible examples.
+
+  - type: input
+    id: workaround
+    attributes:
+      label: Temporary Workaround
+      description: Any workaround used (if applicable)
+      placeholder: "Describe any temporary solution"
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional Context
+      description: Any extra information that may help
+      placeholder: "Configuration details, assumptions, or notes"
