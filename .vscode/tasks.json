@@ -1,0 +1,78 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    // ===============================
+    // --- Backend (uv / FastAPI) ---
+    // ===============================
+    {
+      "label": "Backend: Sync Dependencies (uv)",
+      "type": "shell",
+      "command": "uv sync",
+      "options": {
+        "cwd": "${workspaceFolder}/backend"
+      },
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "Backend: FastAPI Dev Server (uv)",
+      "type": "shell",
+      "command": "uv run uvicorn app:app --host 127.0.0.1 --port 8000 --reload",
+      "options": {
+        "cwd": "${workspaceFolder}/backend"
+      },
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "Backend: Alembic Migrate (uv)",
+      "type": "shell",
+      "command": "uv run alembic upgrade head",
+      "options": {
+        "cwd": "${workspaceFolder}/backend"
+      },
+      "group": "build",
+      "problemMatcher": []
+    },
+    // ===============================
+    // --- Frontend (Flask + npm) ---
+    // ===============================
+    {
+      "label": "Frontend: npm install",
+      "type": "shell",
+      "command": "npm install",
+      "options": {
+        "cwd": "${workspaceFolder}/frontend"
+      },
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "Frontend: Flask Dev Server",
+      "type": "shell",
+      "command": "uv run python -m flask run --host 127.0.0.1 --port 5000",
+      "options": {
+        "cwd": "${workspaceFolder}/frontend"
+      },
+      "group": "build",
+      "problemMatcher": []
+    },
+    // ===============================
+    // --- Installation / Maintenance ---
+    // ===============================
+    {
+      "label": "Install",
+      "type": "shell",
+      "command": "npm install",
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "Reinstall Node Modules",
+      "type": "shell",
+      "command": "npm run rebuild-node-modules",
+      "group": "build",
+      "problemMatcher": []
+    }
+  ]
+}

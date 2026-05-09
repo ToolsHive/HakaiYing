@@ -1,0 +1,38 @@
+{
+    // ===============================
+    // --- Autosave & Editor Behavior ---
+    // ===============================
+    "files.autoSave": "afterDelay",
+    "files.autoSaveDelay": 1000,            // 1 second delay for auto-saving
+    "editor.formatOnSave": true,            // auto-format YAML, TOML, JSON
+    "editor.tabSize": 2,
+    "editor.detectIndentation": false,
+    "search.followSymlinks": false,
+
+    // ===============================
+    // --- Formatting ---
+    // ===============================
+    "editor.defaultFormatter": "esbenp.prettier-vscode",  // use Prettier for formatting
+    "prettier.requireConfig": true,                       // only format if Prettier config exists
+
+    // ===============================
+    // --- Linting ---
+    // ===============================
+    "eslint.enable": true,                 // enable ESLint for JavaScript/TypeScript
+
+    // ===============================
+    // --- Python / uv ---
+    // ===============================
+    "python.defaultInterpreterPath": "${workspaceFolder}/.venv/Scripts/python.exe",
+    "python.analysis.extraPaths": [
+      "${workspaceFolder}"
+    ],
+
+    // ===============================
+    // --- Misslaneous ---
+    // ===============================
+    "npm.packageManager": "npm",
+    "chat.instructionsFilesLocations": {
+      ".github/instructions": true
+    }
+}
