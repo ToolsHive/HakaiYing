@@ -3,7 +3,7 @@
     <p><b>Automated reconnaissance, scanning, and vulnerability analysis for authorized security testing.</b></p>
 
 <p align="center">
-    <a href="LICENSE"><img src="https://img.shields.io/github/license/ToolsHive/HakaiYing?style=for-the-badge&color=5E60CE" alt="License"></a>
+    <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-5E60CE?style=for-the-badge" alt="License: MIT"></a>
     <a href="https://github.com/ToolsHive/HakaiYing/stargazers"><img src="https://img.shields.io/github/stars/ToolsHive/HakaiYing?style=for-the-badge&color=F4B942" alt="Stars"></a>
     <a href="https://github.com/ToolsHive/HakaiYing/network/members"><img src="https://img.shields.io/github/forks/ToolsHive/HakaiYing?style=for-the-badge&color=4895EF" alt="Forks"></a>
     <a href="https://github.com/ToolsHive/HakaiYing/issues"><img src="https://img.shields.io/github/issues/ToolsHive/HakaiYing?style=for-the-badge&color=EF476F" alt="Issues"></a>
